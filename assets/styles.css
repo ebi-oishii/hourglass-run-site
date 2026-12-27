@@ -72,6 +72,7 @@ nav { flex-wrap: wrap; gap: 0 clamp(1.2rem,3vw,2.5rem); font-size: .9rem }
 .crack { background-position: 0 100% }
 .dust { background-position: 100% 0 }
 .bird { background-position: 100% 25% }
+.carpet { background: url("carpet.png") center/contain no-repeat }
 .storm { background-position: 100% 50% }
 .hand { background-position: 100% 75% }
 .twister { background-position: 100% 100% }
