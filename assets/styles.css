@@ -27,7 +27,7 @@ header { border-bottom: 1px solid #d5b57c42 }
 .mast,.foot,nav,.brand { display: flex; align-items: center }
 .mast,.foot { justify-content: space-between; gap: 1.25rem; padding-block: 1rem }
 .mast a,.foot a,.back { text-decoration: none; color: inherit; min-height: 44px; display: inline-flex; align-items: center }
-.mast a:hover,.foot a:hover,.back:hover,nav [aria-current] { color: var(--gold) }
+.mast a:hover,.foot a:hover,.back:hover,.availability:hover,nav [aria-current] { color: var(--gold) }
 nav [aria-current] { box-shadow: inset 0 -2px var(--gold) }
 .brand { gap: .75rem; font-size: 1.23rem; flex-shrink: 0 }
 .brand img { border-radius: 23% }
@@ -46,7 +46,7 @@ nav { flex-wrap: wrap; gap: 0 clamp(1.2rem,3vw,2.5rem); font-size: .9rem }
 .intro h1 { width: 95%; margin: 0 auto }
 .intro h1 img { width: 100% }
 .intro p { max-width: 23em; margin: 2rem auto 1.5rem; font-size: clamp(1rem,1.35vw,1.125rem); text-align: left; text-wrap: pretty; letter-spacing: .022em; line-height: 2 }
-.availability { display: flex; gap: 1em; align-items: center; justify-content: center; font-size: .9rem; letter-spacing: .085em; color: var(--gold) }
+.availability { display: flex; min-height: 44px; gap: 1em; align-items: center; justify-content: center; font-size: .9rem; letter-spacing: .085em; color: var(--gold) }
 .availability::before,.availability::after { content: ""; height: 1px; width: 3.8rem; background: linear-gradient(90deg,transparent,#d2b480) }
 .availability::after { transform: scaleX(-1) }
 .scene { min-width: 0; margin: 0; padding: 0; border: 0; width: 100%; position: relative }
